@@ -8,8 +8,8 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "node --test \"test/**/*.test.js\"",
-    "coverage": "node --test --experimental-test-coverage --test-coverage-exclude=\"test/**\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info \"test/**/*.test.js\""
+    "test": "node --test \"my_tests/**/*.test.js\"",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-exclude=\"my_tests/**\" --test-reporter=spec --test-reporter-destination=stdout --test-reporter=lcov --test-reporter-destination=coverage/lcov.info \"my_tests/**/*.test.js\""
   },
   "license": "Apache-2.0"
 }

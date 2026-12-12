@@ -1,5 +1,6 @@
 /**
- * Tests for toNumber() in src/conversion/stringConversionUtils.js.
+ * Tests for toNumber()
+ * on file src/conversion/stringConversionUtils.js.
  * Priority: MUST. Converts the amount typed into the expense form into a number.
  */
 import { describe, test } from "node:test";

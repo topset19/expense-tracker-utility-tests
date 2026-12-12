@@ -11,7 +11,7 @@ limited to the ten functions an expense tracker application needs most.
 | Path | Content |
 |------|---------|
 | `src/` | Unmodified copy of the library under test (Apache-2.0, see `LICENSE`) |
-| `test/` | Unit tests, one file per tested library file |
+| `my_tests/` | Unit tests, one file per tested library file |
 | `.github/workflows/ci.yml` | GitHub Actions workflow: tests + Coveralls upload |
 
 ## Running locally
@@ -29,3 +29,4 @@ npm run coverage   # run the tests and write coverage/lcov.info
 Tests that expose a library defect are marked with `todo` and refer to an issue
 in this repository's issue tracker. They still run and report their result,
 but they do not fail the pipeline.
+

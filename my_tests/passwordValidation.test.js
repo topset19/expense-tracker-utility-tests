@@ -1,6 +1,6 @@
 /**
- * Tests for hasMinimumLength() and hasNumber() in
- * src/validation/passwordValidationUtils.js.
+ * Tests for hasMinimumLength() and hasNumber()
+ * on src/validation/passwordValidationUtils.js.
  * Priority: MUST. Used to enforce the password policy at registration
  * (at least 8 characters and at least one digit).
  */

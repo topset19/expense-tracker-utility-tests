@@ -1,9 +1,7 @@
 /**
- * Tests for isEmail() in src/validation/emailValidationUtils.js.
+ * Tests for isEmail() 
+ * on src/validation/emailValidationUtils.js.
  * Priority: MUST. Used when a user registers or changes the account email.
- *
- * Tests marked with `todo` document a known defect (see the linked issue).
- * They still run and report their result, but they do not fail the pipeline.
  */
 import { describe, test } from "node:test";
 import assert from "node:assert/strict";

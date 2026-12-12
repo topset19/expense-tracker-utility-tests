@@ -1,6 +1,7 @@
 /**
- * Tests for add() and divide() in src/math/basicMathUtils.js.
- * Priority: MUST. Used to update running balances and to split
+ * Tests for add() and divide().
+ * tests o file: src/math/basicMathUtils.js.
+ * Priority: MUST. 
  * shared expenses between people.
  */
 import { describe, test } from "node:test";

@@ -1,5 +1,6 @@
 /**
- * Tests for differenceInDays() in src/dates/compareDateUtils.js.
+ * Tests for differenceInDays()
+ * tests on src/dates/compareDateUtils.js.
  * Priority: MUST. Used to calculate how many days are left in a budget period.
  * UTC dates are used so that daylight saving time does not affect the results.
  */
