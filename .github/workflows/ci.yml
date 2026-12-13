@@ -1,5 +1,6 @@
 # Runs the unit tests on every push and sends the coverage report to Coveralls.
 name: Tests
+run-name: auto-test
 
 on:
   push:

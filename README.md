@@ -1,7 +1,7 @@
-# Expense Tracker – Utility Library Unit Tests
+# Expense Tracker Utility Library Unit Tests
 
-[![Tests](https://github.com/topset19/expense-tracker-utility-tests/actions/workflows/ci.yml/badge.svg)](https://github.com/topset19/expense-tracker-utility-tests/actions/workflows/ci.yml)
-[![Coverage Status](https://coveralls.io/repos/github/topset19/expense-tracker-utility-tests/badge.svg?branch=main)](https://coveralls.io/github/topset19/expense-tracker-utility-tests?branch=main)
+[![Tests](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+[![Coverage Status](https://coveralls.io/repos/github/OWNER/REPO/badge.svg?branch=main)](https://coveralls.io/github/OWNER/REPO?branch=main)
 
 Unit tests for the [AT00CK37-3004 utility library](https://github.com/petri-rantanen/AT00CK37-3004),
 limited to the ten functions an expense tracker application needs most.
